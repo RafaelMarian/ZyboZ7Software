@@ -1,0 +1,8 @@
+[
+{
+  "directory": "D:/VitisCode/pcam_i2c_test/build",
+  "command": "D:\\AMD\\2026.1\\Vitis\\gnu\\aarch32\\nt\\gcc-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe -ID:/VitisCode/pcam_i2c_test/src -isystem D:/VitisCode/zybo_video_platform/export/zybo_video_platform/sw/standalone_ps7_cortexa9_0/include -isystem D:/AMD/2026.1/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/13.4.0/include -isystem D:/AMD/2026.1/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/13.4.0/include-fixed -isystem D:/AMD/2026.1/Vitis/gnu/aarch32/nt/gcc-arm-none-eabi/aarch32-xilinx-eabi/usr/include  -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=D:/VitisCode/zybo_video_platform/export/zybo_video_platform/sw/standalone_ps7_cortexa9_0/Xilinx.spec -ID:/VitisCode/zybo_video_platform/export/zybo_video_platform/sw/standalone_ps7_cortexa9_0/include -Wall -Wextra      -O0  -g3     -U__clang__ -o CMakeFiles\\pcam_i2c_test.elf.dir\\main.c.obj -c D:\\VitisCode\\pcam_i2c_test\\src\\main.c",
+  "file": "D:\\VitisCode\\pcam_i2c_test\\src\\main.c",
+  "output": "CMakeFiles\\pcam_i2c_test.elf.dir\\main.c.obj"
+}
+]
